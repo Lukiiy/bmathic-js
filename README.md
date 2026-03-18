@@ -1,4 +1,4 @@
-# bmathic-js
+# [bmathic-js](lukiiy.github.io/bmathic-js/)
 
 A web port of [bmathic](https://github.com/Lukiiy/bmathic)!  
 
